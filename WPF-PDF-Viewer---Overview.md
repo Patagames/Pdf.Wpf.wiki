@@ -1,6 +1,7 @@
 [WPF PDF Viewer](https://pdfium.patagames.com/WPF-pdf-viewer/) is a lightweight fully customizable UI WPF FrameworkElement which enables your application to display and interact with PDF files in your own solution. 
 
-PDF Viewer based on C# PDF Library (https://pdfium.patagames.com/c-pdf-library/) - the C# PDF library with following features:
+PDF Viewer based on C# PDF Library https://pdfium.patagames.com/c-pdf-library/
+####Features:
 * Opening and rendering of PDF documents
 * Printing 
 * Searching
